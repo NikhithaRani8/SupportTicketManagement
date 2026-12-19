@@ -1,0 +1,42 @@
+Scenario ID,Executed (Yes/No),Screenshot filename,Log verified (Yes/No),Log timestamp
+P01,Yes,P01_Register.png,Yes,2026-12-18 17:08:29
+P02,Yes,P02_Login.png,Yes,2026-12-18 17:33:55
+P03,Yes,P03_UserDashboard.png,Yes,2026-12-18 17:35:45
+P04,Yes,P04_CreateTicket.png,Yes,2026-12-18 17:47:37
+P05,Yes,P05_MyTickets.png,Yes,2026-12-18 17:58:00
+P06,Yes,P06_TicketDetail.png,Yes,2026-12-18 18:14:38
+P07,Yes,P07_PutTicket.png,Yes,2026-12-18 18:17:03
+P08,Yes,P08_PatchTicket.png,Yes,2026-12-18 18:17:03
+P09,Yes,P09_DeleteTicket.png,Yes,2026-12-18 18:39:50
+P10,Yes,P10_Logout.png,Yes,2026-12-18 18:42:32
+P11,Yes,P11_AdminLogin.png,Yes,2026-12-18 19:20:44
+P12,Yes,P12_AdminDashboard.png,Yes,2026-12-18 19:23:12
+P13,Yes,P13_AllUsers.png,Yes,2026-12-18 19:24:37
+P14,Yes,P14_AllTickets.png,Yes,2026-12-18 19:26:36
+P15,Yes,P15_AdminStatus.png,Yes,2026-12-18 19:29:07
+P16,Yes,P16_AdminPriority.png,Yes,2026-12-18 19:29:07
+P17,Yes,P17_AdminDelete.png,Yes,2026-12-18 18:39:50
+N01,Yes,N01_InvalidEmail.png,Yes,2026-12-18 17:18:09
+N02,Yes,N02_DuplicateEmail.png,Yes,2026-12-18 17:25:09
+N03,Yes,N03_MissingFields.png,Yes,2026-12-18 17:18:09
+N04,Yes,N04_WrongPassword.png,Yes,2026-12-18 17:30:05
+N05,Yes,N05_UnknownEmail.png,Yes,2026-12-18 17:30:05
+N06,Yes,N06_DashboardNoLogin.png,Yes,2026-12-18 17:27:13
+N07,Yes,N07_UserOnAdminDashboard.png,Yes,2026-12-18 19:12:50
+N08,Yes,N08_OtherUsersTicket.png,Yes,2026-12-18 19:15:21
+N09,Yes,N09_MissingTitle.png,Yes,2026-12-18 17:49:42
+N10,Yes,N10_EmptyDescription.png,Yes,2026-12-18 17:49:42
+N11,Yes,N11_InvalidPriority.png,Yes,2026-12-18 17:49:42
+N12,Yes,N12_GetMissing.png,Yes,2026-12-18 18:24:08
+N13,Yes,N13_UpdateMissing.png,No,
+N14,Yes,N14_DeleteMissing.png,Yes,2026-12-18 18:36:38
+N15,Yes,N15_InvalidCategory.png,Yes,2026-12-18 17:49:42
+N16,Yes,N16_AfterLogout.png,Yes,2026-12-18 18:45:33
+N17,Yes,N17_UserAdminPatch.png,Yes,2026-12-18 19:17:23
+N18,Yes,N18_AdminRoleAttempt.png,Yes,2026-12-18 17:08:29
+E01,Yes,E01_CreateDbFailure.png,Yes,2026-12-18 19:37:36
+E02,Yes,E02_RetrievalFailure.png,Yes,2026-12-18 19:38:55
+E03,Yes,E03_UpdateFailure.png,Yes,2026-12-18 19:41:19
+E04,Yes,E04_DeleteFailure.png,Yes,2026-12-18 19:43:21
+E05,Yes,E05_MockException.png,Yes (Pytest caplog assertion),see Pytest_Results
+E06,Yes,E06_SessionFailure.png,Yes,2026-12-18 19:45:44

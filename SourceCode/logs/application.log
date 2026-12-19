@@ -1,0 +1,192 @@
+2026-12-18 16:03:36,479 | INFO    | Administrator account created
+2026-12-18 17:08:29,659 | INFO    | New user registered: user_id=2
+2026-12-18 17:18:09,604 | WARNING | Invalid request data: POST /register fields=[['body', 'email']]
+2026-12-18 17:20:51,593 | WARNING | Invalid request data: POST /register fields=[['body', 'name']]
+2026-12-18 17:22:28,641 | INFO    | New user registered: user_id=3
+2026-12-18 17:25:09,671 | WARNING | Email already registered: POST /register user_id=None status=409
+2026-12-18 17:27:13,188 | WARNING | User attempted restricted access: GET /dashboard user_id=None status=401
+2026-12-18 17:30:05,811 | WARNING | Invalid login credentials: POST /login user_id=None status=401
+2026-12-18 17:32:01,428 | WARNING | Invalid login credentials: POST /login user_id=None status=401
+2026-12-18 17:33:55,023 | INFO    | User logged in successfully: user_id=3 role=user
+2026-12-18 17:35:45,027 | INFO    | User dashboard viewed: user_id=3
+2026-12-18 17:47:37,305 | INFO    | Ticket created successfully: ticket_id=1 user_id=3
+2026-12-18 17:49:42,565 | WARNING | Invalid request data: POST /tickets fields=[['body', 'title']]
+2026-12-18 17:51:43,902 | WARNING | Invalid request data: POST /tickets fields=[['body', 'description']]
+2026-12-18 17:53:18,300 | WARNING | Invalid request data: POST /tickets fields=[['body', 'priority']]
+2026-12-18 17:54:41,760 | WARNING | Invalid request data: POST /tickets fields=[['body', 'category']]
+2026-12-18 17:58:00,564 | INFO    | Tickets retrieved: user_id=3 count=1 source=database
+2026-12-18 18:14:38,877 | INFO    | Tickets retrieved: ticket_id=1 user_id=3
+2026-12-18 18:17:03,071 | INFO    | Ticket updated successfully: ticket_id=1 by user_id=3
+2026-12-18 18:20:56,795 | INFO    | Ticket updated successfully: ticket_id=1 by user_id=3
+2026-12-18 18:24:08,743 | WARNING | Ticket not found: GET /tickets/999 user_id=3 status=404
+2026-12-18 18:27:07,894 | WARNING | Invalid request data: PUT /tickets/999 fields=[['body', 0]]
+2026-12-18 18:27:24,281 | WARNING | Invalid request data: PUT /tickets/999 fields=[['body', 0]]
+2026-12-18 18:28:55,580 | WARNING | Invalid request data: PUT /tickets/999 fields=[['body', 0]]
+2026-12-18 18:32:01,650 | WARNING | Invalid request data: PUT /tickets/999 fields=[['body', 0]]
+2026-12-18 18:36:38,926 | WARNING | Ticket not found: DELETE /tickets/999 user_id=3 status=404
+2026-12-18 18:38:43,607 | INFO    | Ticket created successfully: ticket_id=2 user_id=3
+2026-12-18 18:39:50,206 | INFO    | Ticket deleted: ticket_id=1 by user_id=3
+2026-12-18 18:42:32,309 | INFO    | User logged out: user_id=3
+2026-12-18 18:45:33,962 | WARNING | User attempted restricted access: GET /tickets user_id=None status=401
+2026-12-18 19:10:15,688 | INFO    | New user registered: user_id=4
+2026-12-18 19:10:56,466 | INFO    | User logged in successfully: user_id=4 role=user
+2026-12-18 19:11:50,341 | INFO    | Ticket created successfully: ticket_id=3 user_id=4
+2026-12-18 19:12:50,865 | WARNING | Normal user attempted administrator operation: GET /admin/dashboard user_id=4 status=403
+2026-12-18 19:15:21,589 | WARNING | Forbidden access attempt: GET /tickets/2 user_id=4 status=403
+2026-12-18 19:17:23,900 | WARNING | Normal user attempted administrator operation: PATCH /admin/tickets/3 user_id=4 status=403
+2026-12-18 19:19:26,327 | WARNING | Invalid login credentials: POST /login user_id=4 status=401
+2026-12-18 19:20:44,669 | INFO    | User logged in successfully: user_id=1 role=admin
+2026-12-18 19:23:12,857 | INFO    | Administrator viewed dashboard: user_id=1
+2026-12-18 19:24:37,045 | INFO    | Administrator viewed all users: user_id=1
+2026-12-18 19:26:36,916 | INFO    | Administrator viewed all tickets: user_id=1
+2026-12-18 19:29:07,997 | INFO    | Ticket updated successfully: ticket_id=3 by user_id=1
+2026-12-18 19:29:07,997 | INFO    | Administrator updated ticket status/priority: ticket_id=3 changes={'status': 'In Progress'}
+2026-12-18 19:31:21,604 | INFO    | Ticket updated successfully: ticket_id=3 by user_id=1
+2026-12-18 19:31:21,604 | INFO    | Administrator updated ticket status/priority: ticket_id=3 changes={'priority': 'High'}
+2026-12-18 19:33:07,367 | INFO    | Ticket deleted: ticket_id=3 by user_id=1
+2026-12-18 19:36:42,239 | INFO    | User logged in successfully: user_id=3 role=user
+2026-12-18 19:37:36,647 | ERROR   | Database operation failed: POST /tickets (OperationalError)
+2026-12-18 19:38:55,815 | ERROR   | Database operation failed: GET /tickets (OperationalError)
+2026-12-18 19:41:19,541 | ERROR   | Unexpected application exception: PATCH /tickets/2
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 111, in receive
+    return self.receive_nowait()
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 106, in receive_nowait
+    raise WouldBlock
+anyio.WouldBlock
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 124, in receive
+    return receiver.item
+AttributeError: 'MemoryObjectItemReceiver' object has no attribute 'item'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 126, in receive
+    raise EndOfStream
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/main.py", line 47, in catch_unexpected
+    return await call_next(request)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 758, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 778, in app
+    await route.handle(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 299, in handle
+    await self.app(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 79, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 74, in app
+    response = await func(request)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/fastapi/routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/fastapi/routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 2364, in run_sync_in_worker_thread
+    return await future
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 864, in run
+    result = context.run(func, *args)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/main.py", line 200, in patch_ticket
+    return save_changes(service, ticket, data.model_dump(exclude_unset=True), user)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/main.py", line 105, in save_changes
+    ticket = service.update(ticket, data)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/failure_demo.py", line 17, in unexpected_failure
+    raise RuntimeError("simulated unexpected failure")
+RuntimeError: simulated unexpected failure
+2026-12-18 19:43:21,553 | ERROR   | Unexpected application exception: DELETE /tickets/2
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 111, in receive
+    return self.receive_nowait()
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 106, in receive_nowait
+    raise WouldBlock
+anyio.WouldBlock
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 124, in receive
+    return receiver.item
+AttributeError: 'MemoryObjectItemReceiver' object has no attribute 'item'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/base.py", line 159, in call_next
+    message = await recv_stream.receive()
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/streams/memory.py", line 126, in receive
+    raise EndOfStream
+anyio.EndOfStream
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/main.py", line 47, in catch_unexpected
+    return await call_next(request)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/base.py", line 165, in call_next
+    raise app_exc
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/base.py", line 151, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/middleware/exceptions.py", line 62, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 758, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 778, in app
+    await route.handle(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 299, in handle
+    await self.app(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 79, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 64, in wrapped_app
+    raise exc
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    await app(scope, receive, sender)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/routing.py", line 74, in app
+    response = await func(request)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/fastapi/routing.py", line 278, in app
+    raw_response = await run_endpoint_function(
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/fastapi/routing.py", line 193, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/starlette/concurrency.py", line 42, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func, *args)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 2364, in run_sync_in_worker_thread
+    return await future
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/anyio/_backends/_asyncio.py", line 864, in run
+    result = context.run(func, *args)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/main.py", line 208, in delete_ticket
+    service.delete(ticket)
+  File "/home/labuser/Documents/Online Support Ticket Management System/SourceCode/failure_demo.py", line 17, in unexpected_failure
+    raise RuntimeError("simulated unexpected failure")
+RuntimeError: simulated unexpected failure
+2026-12-18 19:45:44,222 | ERROR   | Database operation failed: POST /register (OperationalError)

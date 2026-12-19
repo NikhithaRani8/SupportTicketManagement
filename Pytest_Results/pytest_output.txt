@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform linux -- Python 3.8.10, pytest-8.1.1, pluggy-1.5.0 -- /home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/labuser/Documents/Online Support Ticket Management System/SourceCode
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.5.2
+collecting ... collected 32 items
+
+tests/test_mocking.py::test_mock_get_success PASSED                      [  3%]
+tests/test_mocking.py::test_mock_get_not_found PASSED                    [  6%]
+tests/test_mocking.py::test_mock_post_success PASSED                     [  9%]
+tests/test_mocking.py::test_mock_exception[error0-Database operation failed] PASSED [ 12%]
+tests/test_mocking.py::test_mock_exception[error1-Unexpected application exception] PASSED [ 15%]
+tests/test_tickets.py::test_registration_hides_password_and_ignores_admin_role PASSED [ 18%]
+tests/test_tickets.py::test_duplicate_email PASSED                       [ 21%]
+tests/test_tickets.py::test_invalid_registration[change0] PASSED         [ 25%]
+tests/test_tickets.py::test_invalid_registration[change1] PASSED         [ 28%]
+tests/test_tickets.py::test_invalid_registration[change2] PASSED         [ 31%]
+tests/test_tickets.py::test_successful_login PASSED                      [ 34%]
+tests/test_tickets.py::test_failed_login[asha@example.com-WrongPassword] PASSED [ 37%]
+tests/test_tickets.py::test_failed_login[unknown@example.com-Support@123] PASSED [ 40%]
+tests/test_tickets.py::test_create_ticket PASSED                         [ 43%]
+tests/test_tickets.py::test_invalid_ticket[change0] PASSED               [ 46%]
+tests/test_tickets.py::test_invalid_ticket[change1] PASSED               [ 50%]
+tests/test_tickets.py::test_invalid_ticket[change2] PASSED               [ 53%]
+tests/test_tickets.py::test_invalid_ticket[change3] PASSED               [ 56%]
+tests/test_tickets.py::test_list_own_tickets_and_cache_invalidation PASSED [ 59%]
+tests/test_tickets.py::test_get_one_ticket PASSED                        [ 62%]
+tests/test_tickets.py::test_put PASSED                                   [ 65%]
+tests/test_tickets.py::test_patch_keeps_other_fields PASSED              [ 68%]
+tests/test_tickets.py::test_delete PASSED                                [ 71%]
+tests/test_tickets.py::test_missing_ticket[get] PASSED                   [ 75%]
+tests/test_tickets.py::test_missing_ticket[delete] PASSED                [ 78%]
+tests/test_tickets.py::test_without_login[/dashboard] PASSED             [ 81%]
+tests/test_tickets.py::test_without_login[/tickets] PASSED               [ 84%]
+tests/test_tickets.py::test_without_login[/admin/dashboard] PASSED       [ 87%]
+tests/test_tickets.py::test_other_users_ticket PASSED                    [ 90%]
+tests/test_tickets.py::test_user_cannot_use_admin_endpoints PASSED       [ 93%]
+tests/test_tickets.py::test_admin_endpoints PASSED                       [ 96%]
+tests/test_tickets.py::test_logout_blocks_access PASSED                  [100%]
+
+=============================== warnings summary ===============================
+tests/test_mocking.py: 5 warnings
+tests/test_tickets.py: 32 warnings
+  /home/labuser/Documents/Online Support Ticket Management System/SourceCode/venv/lib/python3.8/site-packages/httpx/_client.py:680: DeprecationWarning: The 'app' shortcut is now deprecated. Use the explicit style 'transport=WSGITransport(app=...)' instead.
+    warnings.warn(message, DeprecationWarning)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 32 passed, 37 warnings in 16.37s =======================
