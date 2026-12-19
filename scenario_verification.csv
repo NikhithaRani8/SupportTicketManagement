@@ -1,5 +1,5 @@
 Scenario ID,Executed (Yes/No),Screenshot filename,Log verified (Yes/No),Log timestamp
-P01,Yes,P01_Register.png,Yes,2026-12-18 17:08:29
+P01,Yes,P01_Register.png,Yes,2026-12-18 17:22:28
 P02,Yes,P02_Login.png,Yes,2026-12-18 17:33:55
 P03,Yes,P03_UserDashboard.png,Yes,2026-12-18 17:35:45
 P04,Yes,P04_CreateTicket.png,Yes,2026-12-18 17:47:37
@@ -28,7 +28,7 @@ N09,Yes,N09_MissingTitle.png,Yes,2026-12-18 17:49:42
 N10,Yes,N10_EmptyDescription.png,Yes,2026-12-18 17:49:42
 N11,Yes,N11_InvalidPriority.png,Yes,2026-12-18 17:49:42
 N12,Yes,N12_GetMissing.png,Yes,2026-12-18 18:24:08
-N13,Yes,N13_UpdateMissing.png,No,
+N13,Yes,N13_UpdateMissing.png,Yes,2026-12-19 11:31:49
 N14,Yes,N14_DeleteMissing.png,Yes,2026-12-18 18:36:38
 N15,Yes,N15_InvalidCategory.png,Yes,2026-12-18 17:49:42
 N16,Yes,N16_AfterLogout.png,Yes,2026-12-18 18:45:33

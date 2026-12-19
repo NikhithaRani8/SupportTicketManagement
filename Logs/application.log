@@ -190,3 +190,5 @@ Traceback (most recent call last):
     raise RuntimeError("simulated unexpected failure")
 RuntimeError: simulated unexpected failure
 2026-12-18 19:45:44,222 | ERROR   | Database operation failed: POST /register (OperationalError)
+2026-12-19 11:30:51,586 | INFO    | User logged in successfully: user_id=3 role=user
+2026-12-19 11:31:49,149 | WARNING | Ticket not found: PUT /tickets/999 user_id=3 status=404

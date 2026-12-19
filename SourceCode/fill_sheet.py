@@ -8,7 +8,8 @@ SUB = os.path.join(BASE, "..")
 LOG = [l.rstrip("\n") for l in open(os.path.join(SUB, "Logs", "application.log"), encoding="utf-8")]
 
 RULES = {
-    "P01": "New user registered", "P02": "User logged in successfully",
+    "P01": "New user registered: user_id=3", 
+    "P02": "User logged in successfully",
     "P03": "User dashboard viewed", "P04": "Ticket created successfully",
     "P05": "Tickets retrieved: user_id", "P06": "Tickets retrieved: ticket_id",
     "P07": "Ticket updated successfully", "P08": "Ticket updated successfully",
@@ -28,7 +29,7 @@ RULES = {
     "N15": "Invalid request data: POST /tickets",
     "N16": "User attempted restricted access: GET /tickets",
     "N17": "Normal user attempted administrator operation: PATCH /admin/tickets",
-    "N18": "New user registered",
+    "N18": "New user registered: user_id=2",
     "E01": "Database operation failed: POST /tickets", "E02": "Database operation failed: GET /tickets",
     "E03": "Unexpected application exception: PATCH /tickets",
     "E04": "Unexpected application exception: DELETE /tickets",
